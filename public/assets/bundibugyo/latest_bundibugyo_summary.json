@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-08T02:43:45Z",
-  "latest_report_date": "2026-12-05",
-  "latest_days_after_declaration": 204,
-  "latest_sitrep": "205",
-  "latest_cumulative_confirmed_cases": 12758,
-  "latest_source_file": "SitRep_N205_05-12-2026_corrige_VF.pdf",
+  "updated_at": "2026-12-15T10:28:02Z",
+  "latest_report_date": "2026-12-13",
+  "latest_days_after_declaration": 212,
+  "latest_sitrep": "213",
+  "latest_cumulative_confirmed_cases": 13278,
+  "latest_source_file": "SitRep_N213_13-12-2026_VF.pdf",
   "website_index_updated": true
 }
